@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1020"/>
+      <stop offset="55%" stop-color="#162244"/>
+      <stop offset="100%" stop-color="#0b0d17"/>
+    </linearGradient>
+    <radialGradient id="flare" cx="68%" cy="66%" r="36%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0a1020" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#night)"/>
+  <rect width="800" height="500" fill="url(#flare)"/>
+  <g fill="#0c1326" opacity="0.9">
+    <rect x="40" y="130" width="52" height="220"/>
+    <rect x="112" y="95" width="64" height="255"/>
+    <rect x="195" y="150" width="70" height="200"/>
+    <rect x="290" y="110" width="58" height="240"/>
+    <rect x="465" y="140" width="80" height="210"/>
+    <rect x="570" y="88" width="62" height="262"/>
+    <rect x="655" y="135" width="90" height="215"/>
+  </g>
+  <rect x="0" y="340" width="800" height="160" fill="#0d111b"/>
+  <path d="M190 365 Q290 292 475 292 L585 328 Q640 340 650 368 L642 396 L185 396 Z" fill="#131622" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="288" cy="395" r="30" fill="#0a0c12" stroke="#64748b" stroke-width="4"/>
+  <circle cx="556" cy="395" r="30" fill="#0a0c12" stroke="#64748b" stroke-width="4"/>
+  <ellipse cx="626" cy="356" rx="18" ry="5" fill="#7dd3fc" opacity="0.92"/>
+  <rect x="500" y="354" width="240" height="3" fill="#38bdf8" opacity="0.35"/>
+</svg>
